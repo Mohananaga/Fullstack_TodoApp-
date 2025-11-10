@@ -1,0 +1,23 @@
+# === Node.js ===
+backend/node_modules/
+frontend/node_modules/
+backend/package-lock.json
+frontend/package-lock.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+backend/.env
+frontend/.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build or dist folders (if any)
+frontend/dist/
+frontend/build/
+backend/dist/
